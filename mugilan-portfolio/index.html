@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mugilan S — Backend Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Three.js CDN -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-logo">MS<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero" data-label="01">Home</a></li>
+      <li><a href="#about" data-label="02">About</a></li>
+      <li><a href="#projects" data-label="03">Projects</a></li>
+      <li><a href="#contact" data-label="04">Contact</a></li>
+    </ul>
+    <a href="mailto:mugimugi2244@gmail.com" class="nav-cta">Hire Me</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════ -->
+  <section id="hero" class="section">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="blink">▋</span> Backend Developer</p>
+      <h1 class="hero-name">
+        <span class="name-line" data-text="MUGILAN">MUGILAN</span>
+        <span class="name-line accent" data-text="S.">S.</span>
+      </h1>
+      <p class="hero-sub">C++ · Java · Python · System Design · RAG Pipelines</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Let's Talk →</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">250+</span><span class="stat-label">LeetCode</span></div>
+      <div class="stat"><span class="stat-num">3</span><span class="stat-label">Projects</span></div>
+      <div class="stat"><span class="stat-num">7.5</span><span class="stat-label">CGPA</span></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════ -->
+  <section id="about" class="section">
+    <canvas id="about-canvas"></canvas>
+    <div class="about-content">
+      <div class="section-tag">About Me</div>
+      <h2 class="section-title">Building the <em>backbone</em><br/>of the web.</h2>
+      <p class="about-bio">
+        Backend-focused developer currently pursuing B.Tech in AI & Data Science at SKCT, Coimbatore.
+        I build search systems, RAG pipelines, and scalable REST APIs — obsessing over
+        latency, correctness, and clean architecture.
+      </p>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <div class="skill-tags">
+            <span>C++</span><span>Java</span><span>Python</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Backend</h4>
+          <div class="skill-tags">
+            <span>Spring Boot</span><span>FastAPI</span><span>REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>AI / ML</h4>
+          <div class="skill-tags">
+            <span>RAG Pipelines</span><span>LLM Integration</span><span>FAISS</span><span>ChromaDB</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Cloud & Tools</h4>
+          <div class="skill-tags">
+            <span>AWS EC2/S3</span><span>Docker</span><span>MySQL</span><span>Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-3d-container">
+      <div id="skill-sphere-mount"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       PROJECTS SECTION
+  ═══════════════════════════════════════ -->
+  <section id="projects" class="section">
+    <canvas id="projects-canvas"></canvas>
+    <div class="projects-content">
+      <div class="section-tag">Work</div>
+      <h2 class="section-title">Selected <em>Projects</em></h2>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card" data-index="0">
+          <div class="project-card-inner">
+            <div class="project-card-front">
+              <div class="project-num">01</div>
+              <div class="project-icon">⚡</div>
+              <h3>Search Engine</h3>
+              <p>High-performance C++ search with TF-IDF / BM25 ranking</p>
+              <div class="project-tags"><span>C++</span><span>DSA</span><span>STL</span><span>IR</span></div>
+            </div>
+            <div class="project-card-back">
+              <h3>Search Engine</h3>
+              <ul>
+                <li>Inverted index + TF-IDF/BM25 ranking</li>
+                <li>35% reduced query latency via optimized indexing</li>
+                <li>Tokenization via STL maps & tries</li>
+              </ul>
+              <a href="https://github.com/Mugilanss/BEST-RANKING_SEARCH" target="_blank" class="project-link">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-index="1">
+          <div class="project-card-inner">
+            <div class="project-card-front">
+              <div class="project-num">02</div>
+              <div class="project-icon">🧠</div>
+              <h3>RAG Q&A System</h3>
+              <p>LLM-powered retrieval over 10k+ documents via FastAPI</p>
+              <div class="project-tags"><span>Python</span><span>FastAPI</span><span>FAISS</span><span>LLM</span></div>
+            </div>
+            <div class="project-card-back">
+              <h3>RAG Q&A System</h3>
+              <ul>
+                <li>RAG pipeline: embeddings + vector search + LLM</li>
+                <li>10k+ document ingestion & semantic search</li>
+                <li>REST query endpoints via FastAPI</li>
+              </ul>
+              <a href="https://github.com/Mugilanss/RAG" target="_blank" class="project-link">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-index="2">
+          <div class="project-card-inner">
+            <div class="project-card-front">
+              <div class="project-num">03</div>
+              <div class="project-icon">⚔️</div>
+              <h3>Anime CMS</h3>
+              <p>Full-stack CRUD with Spring Boot, React & JWT auth</p>
+              <div class="project-tags"><span>Spring Boot</span><span>React</span><span>MySQL</span><span>JWT</span></div>
+            </div>
+            <div class="project-card-back">
+              <h3>Anime CMS</h3>
+              <ul>
+                <li>Full-stack CRUD with sub-second query response</li>
+                <li>JWT auth + role-based access control</li>
+                <li>Optimized SQL queries for secure data mgmt</li>
+              </ul>
+              <span class="project-link muted">Private Repo</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT SECTION
+  ═══════════════════════════════════════ -->
+  <section id="contact" class="section">
+    <canvas id="contact-canvas"></canvas>
+    <div class="contact-content">
+      <div class="section-tag">Contact</div>
+      <h2 class="section-title">Let's <em>build</em><br/>something.</h2>
+
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="t-btn red"></span>
+          <span class="t-btn yellow"></span>
+          <span class="t-btn green"></span>
+          <span class="t-title">mugilan@dev ~ contact</span>
+        </div>
+        <div class="terminal-body">
+          <p class="t-line"><span class="t-prompt">$</span> whoami</p>
+          <p class="t-output">Mugilan S — Backend Developer, Coimbatore</p>
+          <p class="t-line"><span class="t-prompt">$</span> cat contact.json</p>
+          <div class="t-output contact-json">
+            <span class="json-key">"email"</span>: <a href="mailto:mugimugi2244@gmail.com" class="json-val">"mugimugi2244@gmail.com"</a>,<br/>
+            <span class="json-key">"github"</span>: <a href="https://github.com/Mugilanss" target="_blank" class="json-val">"github.com/Mugilanss"</a>,<br/>
+            <span class="json-key">"leetcode"</span>: <a href="https://leetcode.com/u/SMugi_leet" target="_blank" class="json-val">"leetcode.com/u/SMugi_leet"</a>,<br/>
+            <span class="json-key">"phone"</span>: <span class="json-val">"+91 6369356981"</span>
+          </div>
+          <p class="t-line"><span class="t-prompt">$</span> <span class="blink">▋</span></p>
+        </div>
+      </div>
+
+      <a href="mailto:mugimugi2244@gmail.com" class="cta-big">Send a Message →</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Mugilan S — Built with Three.js & passion.</p>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
